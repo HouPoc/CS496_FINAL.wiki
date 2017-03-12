@@ -8,3 +8,5 @@
    *  Post Users
    *  Get User/Users
    *  Get Game/Games 
+   *  Patch User (Change Linked Steam ID)
+   *  Delete User 
