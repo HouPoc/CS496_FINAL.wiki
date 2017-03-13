@@ -5,8 +5,9 @@
    *  Get User Baich Info
    *  Get User Owned Games
 4. Rest API
-   *  Post Users
-   *  Get User/Users
-   *  Get Game/Games 
-   *  Patch User (Change Linked Steam ID)
+   *  Post Users (checked)
+   *  Get User (checked)
+   *  Get Game/Games (checked)
+   *  Patch User (Change Linked Steam ID or active state)
    *  Delete User 
+   *  Put User
